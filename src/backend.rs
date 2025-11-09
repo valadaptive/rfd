@@ -10,7 +10,8 @@ use std::pin::Pin;
         target_os = "freebsd",
         target_os = "dragonfly",
         target_os = "netbsd",
-        target_os = "openbsd"
+        target_os = "openbsd",
+        target_os = "android"
     ),
     not(feature = "gtk3")
 ))]
@@ -22,7 +23,8 @@ mod linux;
         target_os = "freebsd",
         target_os = "dragonfly",
         target_os = "netbsd",
-        target_os = "openbsd"
+        target_os = "openbsd",
+        target_os = "android"
     ),
     feature = "gtk3"
 ))]
@@ -39,7 +41,8 @@ mod win_cid;
         target_os = "freebsd",
         target_os = "dragonfly",
         target_os = "netbsd",
-        target_os = "openbsd"
+        target_os = "openbsd",
+        target_os = "android"
     ),
     not(feature = "gtk3")
 ))]
